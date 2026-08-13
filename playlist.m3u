@@ -143,9 +143,6 @@ https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8
 # http://nocable.cc:8080/5AGbfz/324331/57304
 # https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/330px-CNA_new_logo.svg.png
 
-#EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca@SD" tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="Canada",Qello Concerts by Stingray
-https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-
 #EXTINF:-1 tvg-id="TSN1.ca" tvg-name="TSN1" tvg-logo="https://i.ibb.co/sFh5z2s/TSN1.png" group-title="Canada",TSN 1
 http://40.160.24.55/TSN_1/index.m3u8
 # http://cdn1host.online:2999/live/bongus/35zqYxrbg0/1195.ts
